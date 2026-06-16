@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="side side-left rellax" data-rellax-speed="10">
+      <div>office@fabianfallend.com</div>
+    </div>
+
+    <div class="container">
+      <nav>
+        <a href="#">HOME</a>
+        <a href="#">WORK</a>
+        <a href="#">ABOUT</a>
+        <a class="active">FORM</a>
+      </nav>
+
+      <h1>
+        P<span>h</span><span class="delay3-2">o</span>tog
+        <span class="delay3-2">r</span>aph
+        <span class="delay3-2">y</span> Exhi<span class="delay3-2">t</span
+        ><span class="delay3-2">i</span>on <span>OF</span><br />
+        <span class="delay3-2">F</span>ABI<span class="delay3-2">A</span>N
+        FRED<span class="delay3-2">I</span><span class="delay3-2">N</span
+        ><span class="delay3-2">A</span>ND FAL<span class="delay3-2">L</span
+        >E<span class="delay3-2">N</span><span class="delay3-2">D</span>
+      </h1>
+
+      <form id="form" class="form-grid">
+        <div class="block">
+          <h3>Days</h3>
+          <div class="days">
+            <div class="day">Vendredi 4 Janvier 2027 10:00-22:00</div>
+            <div class="day active">Samedi 5 Janvier 2027 10:00-20:00</div>
+            <div class="day">Dimanche 6 Janvier 2027 9:00-16:00</div>
+          </div>
+        </div>
+
+        <div class="block">
+          <label>Name</label>
+          <input type="text" />
+        </div>
+
+        <div class="block">
+          <label>Surname</label>
+          <input type="text" />
+        </div>
+        <div class="block">
+          <h3>Tickets</h3>
+
+          <div class="ticket">
+            <span>Child €5.00</span>
+            <div class="qty">
+              <button type="button" class="minus">-</button>
+              <span class="value">0</span>
+              <button type="button" class="plus">+</button>
+            </div>
+          </div>
+
+          <div class="ticket">
+            <span>Adult €10.00</span>
+            <div class="qty">
+              <button type="button" class="minus">-</button>
+              <span class="value">0</span>
+              <button type="button" class="plus">+</button>
+            </div>
+          </div>
+
+          <div class="ticket">
+            <span>Student €8.00</span>
+            <div class="qty">
+              <button type="button" class="minus">-</button>
+              <span class="value">0</span>
+              <button type="button" class="plus">+</button>
+            </div>
+          </div>
+
+          <div class="total">Total €<span id="total">0</span></div>
+        </div>
+
+        <div class="block">
+          <label>Email</label>
+          <input type="email" />
+        </div>
+
+        <div class="block">
+          <label>Phone number</label>
+          <div class="phone">
+            <input type="text" value="+41" />
+            <input type="text" placeholder="..." />
+          </div>
+        </div>
+
+        <div class="buttons">
+          <button type="button" id="cancel">Cancel</button>
+          <button type="submit" id="send">Send</button>
+        </div>
+      </form>
+
+      <div class="rellax side side-right" data-rellax-speed="4">
+        <div class="writing-mode-example">FORMS</div>
+      </div>
+    </div>
+    <div class="thankyou hidden">
+      <h1>THANKS YOU</h1>
+      <a id="home" href="https://www.fabianfallend.com">Home ></a>
+      <button id="back-to-form" class="back-button">← Back</button>
+    </div>
+    <script src="rellax.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
